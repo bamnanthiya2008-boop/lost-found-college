@@ -666,7 +666,11 @@
 <script>
   document.querySelectorAll('button[onclick*="login-modal"]').forEach((button) => {
     if (!button.closest('#login-modal')) {
-      button.onclick = () => { window.location.href = '../lost_found_college_login/login.html'; };
+      button.onclick = () => {
+        window.location.href = localStorage.getItem('lostFoundProfile')
+          ? '../profile.html'
+          : '../lost_found_college_login/login.html';
+      };
     }
   });
 </script>
