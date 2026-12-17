@@ -680,9 +680,12 @@
   const filterSection = pageSections.find((section) => section.querySelector('h3'));
   const feedSection = pageSections.find((section) => section.querySelector('h4'));
 
-  [actionSection, custodySection, statsSection].forEach((section) => {
+  [filterSection, feedSection, custodySection, statsSection].forEach((section) => {
     if (section) section.style.setProperty('display', 'none', 'important');
   });
+  if (actionSection?.firstElementChild?.firstElementChild) {
+    actionSection.firstElementChild.firstElementChild.style.setProperty('display', 'none', 'important');
+  }
   if (filterSection) {
     filterSection.style.paddingTop = '1.5rem';
     const recentHeading = filterSection.querySelector('h3');
