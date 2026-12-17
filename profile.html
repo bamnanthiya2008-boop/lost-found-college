@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ข้อมูลส่วนตัว | วิทยาลัย Lost & Found</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#001b45;--ink:#152033;--muted:#5e6878;--canvas:#f7f9ff;--soft:#edf2ff;--line:#dfe5f0;--gold:#b87900;--green:#216047}
+    *{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:14px/1.55 "Plus Jakarta Sans",sans-serif}.bar,.main,.footer{max-width:1080px;margin:auto;padding-left:24px;padding-right:24px}.top{background:#fffffff2;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2;backdrop-filter:blur(12px)}.bar{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;color:var(--navy);text-decoration:none}.mark{width:42px;height:42px;border-radius:9px;display:grid;place-items:center;background:var(--navy);color:#fff;font-size:22px}.brand strong{display:block;font:600 22px/1.05 Newsreader,serif}.brand small{color:var(--muted);font-size:10px}.nav{display:flex;gap:8px;align-items:center}.nav a,.nav button{border:0;background:transparent;padding:8px 12px;border-radius:6px;color:var(--navy);font:600 12px "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer}.nav a:hover,.nav button:hover{background:var(--soft)}.main{padding-top:48px;padding-bottom:72px}.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}.heading{margin-bottom:24px}.heading h1{margin:5px 0 8px;color:var(--navy);font:600 42px/1.1 Newsreader,serif}.heading p{margin:0;color:var(--muted)}.layout{display:grid;grid-template-columns:280px 1fr;gap:20px}.card{border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 7px 22px #0f274e0d}.identity{padding:24px;text-align:center}.avatar{width:92px;height:92px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font:600 38px Newsreader,serif}.identity h2{margin:0;color:var(--navy);font:600 24px Newsreader,serif}.identity p{margin:4px 0 16px;color:var(--muted);font-size:12px}.badge{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:#e3f4eb;color:var(--green);font-size:11px;font-weight:700}.details{padding:24px}.details h2{margin:0 0 18px;color:var(--navy);font:600 25px Newsreader,serif}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{padding:13px 14px;border:1px solid var(--line);border-radius:8px;background:var(--canvas)}.field small{display:block;margin-bottom:3px;color:var(--muted);font-size:11px}.field strong{color:var(--navy);font-size:13px;word-break:break-word}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.stat{padding:17px;border-radius:9px;background:var(--soft)}.stat strong{display:block;color:var(--navy);font:600 28px Newsreader,serif}.stat span{color:var(--muted);font-size:11px}.note{margin-top:14px;padding:14px;border-left:3px solid var(--gold);background:#fff8e8;color:#6f4b00;font-size:12px}.footer{padding-top:22px;padding-bottom:22px;color:var(--muted);font-size:11px}.footer strong{display:block;color:var(--navy);font:600 18px Newsreader,serif}@media(max-width:720px){.bar,.main,.footer{padding-left:14px;padding-right:14px}.bar{align-items:flex-start;flex-direction:column;padding-top:12px;padding-bottom:12px}.nav{flex-wrap:wrap}.heading h1{font-size:36px}.layout{grid-template-columns:1fr}.fields,.stats{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="bar"><a class="brand" href="index.html"><span class="mark">⌂</span><span><strong>วิทยาลัย Lost & Found</strong><small>ระบบของหายประจำวิทยาลัย</small></span></a><nav class="nav"><a href="index.html">หน้าหลัก</a><a href="report-history.html">ประวัติการแจ้ง</a><button type="button" onclick="logout()">ออกจากระบบ</button></nav></div></header>
+  <main class="main">
+    <section class="heading"><div class="eyebrow">My account</div><h1>ข้อมูลส่วนตัว</h1><p>ตรวจสอบข้อมูลบัญชีและสถิติการใช้งานระบบของคุณ</p></section>
+    <section class="layout">
+      <aside class="card identity"><div class="avatar" id="avatar">น</div><h2 id="display-name">นักศึกษา</h2><p id="display-role">นักศึกษา</p><span class="badge">● บัญชีได้รับการยืนยัน</span></aside>
+      <div>
+        <section class="card details"><h2>รายละเอียดบัญชี</h2><div class="fields"><div class="field"><small>ชื่อ-นามสกุล</small><strong id="full-name">นักศึกษา วิทยาลัย</strong></div><div class="field"><small>รหัสนักศึกษา / รหัสผู้ใช้</small><strong id="user-id">ยังไม่ได้ระบุ</strong></div><div class="field"><small>อีเมลสถาบัน</small><strong id="email">ยังไม่ได้ระบุ</strong></div><div class="field"><small>ประเภทบัญชี</small><strong id="account-type">นักศึกษา</strong></div><div class="field"><small>เบอร์โทรศัพท์</small><strong>ยังไม่ได้ระบุ</strong></div><div class="field"><small>เข้าสู่ระบบล่าสุด</small><strong id="last-login">วันนี้</strong></div></div></section>
+        <section class="stats"><div class="stat"><strong>0</strong><span>รายการแจ้งของหาย</span></div><div class="stat"><strong>0</strong><span>รายการแจ้งพบของ</span></div><div class="stat"><strong>0</strong><span>คำขอรับคืน</span></div></section>
+        <div class="note">หน้านี้เป็นข้อมูลตัวอย่างจากโหมดสาธิต ข้อมูลจริงจะเชื่อมต่อกับบัญชีวิทยาลัยเมื่อเปิดใช้งานระบบฐานข้อมูล</div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><strong>ห้องฝ่ายกิจการนักเรียน-นักศึกษา</strong>ตึกอำนวยการ ชั้น 1 · จันทร์–ศุกร์ 08:00–16:30 น.</footer>
+  <script>
+    const profile = JSON.parse(localStorage.getItem('lostFoundProfile') || '{}');
+    const identifier = profile.identifier || 'STD-673024';
+    const roleNames = {student:'นักศึกษา', staff:'อาจารย์ / เจ้าหน้าที่', guest:'บุคคลภายนอก'};
+    const role = roleNames[profile.role] || 'นักศึกษา';
+    const shortId = identifier.includes('@') ? identifier.split('@')[0] : identifier;
+    const name = profile.name || (role === 'นักศึกษา' ? 'นักศึกษา วิทยาลัย' : role);
+    document.getElementById('display-name').textContent = name;
+    document.getElementById('display-role').textContent = role;
+    document.getElementById('full-name').textContent = name;
+    document.getElementById('user-id').textContent = shortId;
+    document.getElementById('email').textContent = identifier.includes('@') ? identifier : shortId + '@college.ac.th';
+    document.getElementById('account-type').textContent = role;
+    document.getElementById('avatar').textContent = name.trim().charAt(0) || 'น';
+    document.getElementById('last-login').textContent = new Date().toLocaleString('th-TH',{dateStyle:'medium',timeStyle:'short'});
+    function logout(){localStorage.removeItem('lostFoundProfile');location.href='index.html';}
+  </script>
+</body>
+</html>

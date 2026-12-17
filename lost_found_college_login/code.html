@@ -260,7 +260,8 @@
         btn.disabled = false;
         btn.classList.remove('opacity-80', 'cursor-wait', 'bg-emerald-700');
         btn.classList.add('bg-primary');
-        alert('ยินดีต้อนรับเข้าสู่ระบบ วิทยาลัย Lost & Found (โหมดสาธิต)');
+        localStorage.setItem('lostFoundProfile', JSON.stringify({identifier: document.getElementById('identifier-input').value.trim(), role: currentRole, name: currentRole === 'student' ? 'นักศึกษา วิทยาลัย' : currentRole === 'staff' ? 'เจ้าหน้าที่วิทยาลัย' : 'ผู้ใช้งานทั่วไป'}));
+        window.top.location.href = '../profile.html';
       }, 1200);
     }, 1500);
   }
