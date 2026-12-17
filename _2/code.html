@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+
+<html lang="th"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>วิทยาลัย Lost &amp; Found - ระบบของหายประจำวิทยาลัย</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface-tint": "#4c5e84", "tertiary": "#001810", "tertiary-fixed-dim": "#96d3b9", "on-primary": "#ffffff", "surface-container-high": "#e3e8f4", "on-surface-variant": "#44474e", "inverse-surface": "#2b313a", "secondary": "#7f5700", "on-secondary-fixed-variant": "#604100", "on-secondary": "#ffffff", "error-container": "#ffdad6", "inverse-primary": "#b4c6f2", "secondary-container": "#fdba45", "outline": "#75777f", "primary-fixed": "#d8e2ff", "surface-container": "#e9eefa", "on-secondary-container": "#6f4b00", "background": "#f8f9ff", "tertiary-container": "#002f22", "error": "#ba1a1a", "on-tertiary-fixed": "#002116", "inverse-on-surface": "#ebf1fd", "on-error": "#ffffff", "outline-variant": "#c5c6cf", "on-primary-container": "#7d90b9", "surface-container-low": "#eff4ff", "tertiary-fixed": "#b2f0d5", "on-tertiary-fixed-variant": "#10503d", "primary-container": "#14284b", "primary-fixed-dim": "#b4c6f2", "surface-variant": "#dde3ef", "on-error-container": "#93000a", "surface": "#f8f9ff", "on-background": "#161c24", "surface-dim": "#d5dae6", "surface-container-highest": "#dde3ef", "secondary-fixed": "#ffdeae", "on-surface": "#161c24", "secondary-fixed-dim": "#fdba45", "surface-container-lowest": "#ffffff", "surface-bright": "#f8f9ff", "on-primary-fixed": "#041b3d", "on-primary-fixed-variant": "#34466b", "on-tertiary": "#ffffff", "primary": "#001333", "on-secondary-fixed": "#281900", "on-tertiary-container": "#609b84" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xs": "0.25rem", "gutter-mobile": "0.75rem", "margin-mobile": "1rem", "space-sm": "0.5rem", "gutter": "1.25rem", "space-xl": "2.5rem", "margin": "2rem", "space-lg": "1.5rem", "space-md": "1rem" }, "fontFamily": { "body-md": ["Plus Jakarta Sans"], "label-badge": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Newsreader"], "headline-lg": ["Newsreader"], "body-sm": ["Plus Jakarta Sans"], "headline-xl": ["Newsreader"], "headline-md": ["Newsreader"], "body-lg": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Newsreader"], "title-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"] }, "fontSize": { "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }], "label-badge": ["11px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "700" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "headline-xl": ["44px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }], "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-xl-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 max-w-7xl mx-auto px-margin-mobile lg:px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><div class="w-10 h-10 rounded-xl bg-primary-container flex items-center justify-center text-on-primary font-headline-md"><span class="material-symbols-outlined text-[22px]">school</span></div><div class="flex flex-col"><span class="font-title-md text-title-md text-primary leading-tight tracking-tight">วิทยาลัย Lost &amp; Found</span><span class="font-label-badge text-label-badge text-on-surface-variant uppercase tracking-wider">ระบบของหายประจำวิทยาลัย</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-surface-container-high text-on-surface font-label-lg rounded-lg"><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="หน้าหลัก" href="../index.html">หน้าหลัก</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="แจ้งของหาย-(ด่วน)" href="../_3/code.html">แจ้งของหาย (ด่วน)</a><a aria-current="page" class="px-space-md py-space-sm transition-colors bg-surface-container-high text-on-surface font-label-lg rounded-lg" data-path="แจ้งพบของ-(เก็บได้)" href="../_2/code.html">แจ้งพบของ (เก็บได้)</a><a class="px-space-md py-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" data-path="ติดต่อห้องกิจการ" href="../contact.html">ติดต่อห้องกิจการ</a></nav><div class="flex items-center gap-space-md"><div class="hidden sm:flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-space-xs rounded-full shadow-[0_1px_3px_rgba(20,40,75,0.04)]"><span class="material-symbols-outlined text-secondary text-[16px]">badge</span><div class="flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-none">รหัสนักศึกษา</span><span class="font-body-sm text-body-sm text-on-surface-variant font-mono leading-none mt-0.5">STD-673024</span></div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface flex-grow"><div class="flex flex-col w-full">
+<!-- Top Utility Contextual Header -->
+<div class="w-full bg-surface-container-low py-space-lg px-margin-mobile lg:px-margin">
+<div class="max-w-4xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-secondary flex items-center justify-center text-on-secondary shadow-sm">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-badge text-label-badge px-space-sm py-0.5 rounded-full uppercase">Good Citizen Portal</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm">· ประจำภาคเรียนที่ 2/2567</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary leading-tight mt-0.5">แจ้งพบของ (เก็บได้รอบวิทยาลัย)</h1>
+</div>
+</div>
+<div class="bg-surface-container-lowest px-space-md py-space-sm rounded-xl shadow-sm flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-surface">เจ้าหน้าที่ฝ่ายกิจการพร้อมรับมอบทรัพย์สิน</span>
+</div>
+</div>
+</div>
+<div class="max-w-4xl mx-auto w-full px-margin-mobile lg:px-margin py-space-lg">
+<!-- Quick Notice Card -->
+<div class="bg-surface-container rounded-xl p-space-md mb-space-lg shadow-sm flex items-start gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[24px] mt-0.5">verified_user</span>
+<div class="flex-1">
+<p class="font-title-md text-title-md text-primary font-semibold">ขอบคุณในความซื่อสัตย์และมีน้ำใจต่อนักศึกษาด้วยกัน!</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+          กรอกเพียง 5 จุดสำคัญด้านล่าง ระบบจะแจ้งเตือนบอร์ดของหายและแจ้งผู้ดูแลโดยอัตโนมัติ เพื่อส่งมอบคืนเจ้าของอย่างปลอดภัย
+        </p>
+</div>
+</div>
+<!-- Main Intake Form -->
+<form class="space-y-space-lg" id="found-item-form" onsubmit="event.preventDefault(); submitForm();">
+<!-- 1. ของที่เก็บได้ -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center font-bold">1</span>
+<div>
+<h2 class="font-title-md text-title-md text-primary">ของที่เก็บได้ (ชื่อและลักษณะเด่น)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">ระบุสิ่งที่เห็นชัดเจน เช่น สี ยี่ห้อ หรือเครื่องหมายประจำตัว</p>
+</div>
+</div>
+<div class="space-y-space-sm">
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md px-space-md py-space-sm rounded-lg outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="item-name" placeholder="เช่น 'กุญแจรถมอเตอร์ไซค์พร้อมพวงกุญแจหมีสีน้ำตาล', 'บัตรนักศึกษา ปวช.2 แผนกช่างกล'" required="" type="text"/>
+<div class="flex flex-wrap gap-space-xs pt-1">
+<span class="font-label-badge text-label-badge text-on-surface-variant self-center mr-1">แท็กด่วน:</span>
+<button class="px-space-sm py-0.5 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-colors" onclick="appendTag('บัตรนักศึกษา/กระเป๋าสตางค์')" type="button">บัตรนักศึกษา/กระเป๋าสตางค์</button>
+<button class="px-space-sm py-0.5 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-colors" onclick="appendTag('กุญแจรถ/กุญแจตู้ล็อกเกอร์')" type="button">กุญแจรถ/ตู้</button>
+<button class="px-space-sm py-0.5 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-colors" onclick="appendTag('หูฟังไร้สาย/อุปกรณ์ไอที')" type="button">หูฟัง/ไอที</button>
+<button class="px-space-sm py-0.5 rounded-full bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md transition-colors" onclick="appendTag('สมุดเลกเชอร์/ชีทวิชา')" type="button">สมุด/เอกสาร</button>
+</div>
+</div>
+</section>
+<!-- 2. จุดที่เก็บได้ -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center font-bold">2</span>
+<div>
+<h2 class="font-title-md text-title-md text-primary">จุดที่เก็บได้ (พิกัดในวิทยาลัย)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">ระบุอาคาร โซน หรือจุดสังเกตเพื่อช่วยเจ้าของทบทวนเส้นทาง</p>
+</div>
+</div>
+<div class="space-y-space-sm">
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md px-space-md py-space-sm rounded-lg outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="item-location" placeholder="เช่น 'โต๊ะม้าหินหน้าอาคาร 1 ฝั่งต้นไทร', 'โรงอาหาร โต๊ะกลางแถวร้านข้าวมันไก่', 'ห้องน้ำหญิงชั้น 2 อาคารเรียนรวม'" required="" type="text"/>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-xs pt-1">
+<button class="text-left p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-variant transition-colors flex items-center gap-1.5" onclick="setLocation('โต๊ะม้าหินหน้าตึก 1')" type="button">
+<span class="material-symbols-outlined text-secondary text-[18px]">deck</span>
+<span class="font-label-md text-label-md text-on-surface truncate">ม้าหินตึก 1</span>
+</button>
+<button class="text-left p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-variant transition-colors flex items-center gap-1.5" onclick="setLocation('โรงอาหารกลาง')" type="button">
+<span class="material-symbols-outlined text-secondary text-[18px]">restaurant</span>
+<span class="font-label-md text-label-md text-on-surface truncate">โรงอาหารกลาง</span>
+</button>
+<button class="text-left p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-variant transition-colors flex items-center gap-1.5" onclick="setLocation('ห้องสมุดชั้น 2')" type="button">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_library</span>
+<span class="font-label-md text-label-md text-on-surface truncate">ห้องสมุดชั้น 2</span>
+</button>
+<button class="text-left p-space-sm rounded-lg bg-surface-container-high hover:bg-surface-variant transition-colors flex items-center gap-1.5" onclick="setLocation('ลานจอดรถจักรยานยนต์')" type="button">
+<span class="material-symbols-outlined text-secondary text-[18px]">two_wheeler</span>
+<span class="font-label-md text-label-md text-on-surface truncate">ลานจอดมอไซค์</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 3. รูปถ่ายสิ่งของ -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center font-bold">3</span>
+<div>
+<h2 class="font-title-md text-title-md text-primary">รูปถ่ายสิ่งของ</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">ถ่ายสดผ่านกล้องมือถือหรือแนบรูปถ่ายจากคลังภาพ</p>
+</div>
+</div>
+<span class="font-label-badge text-label-badge px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">แนะนำเป็นอย่างยิ่ง</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<label class="group relative flex flex-col items-center justify-center h-48 bg-surface-container-low hover:bg-surface-container rounded-xl cursor-pointer transition-all p-space-md text-center">
+<input accept="image/*" class="sr-only" onchange="previewUpload(event)" type="file"/>
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed mb-space-sm group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[26px]">photo_camera</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">กดเพื่อเปิดกล้อง หรือเลือกรูป</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant mt-1">รองรับ JPG, PNG สูงสุด 10MB</span>
+</label>
+<!-- Uploaded Preview Canvas / Placeholder Reference -->
+<div class="h-48 rounded-xl bg-surface-container overflow-hidden relative flex flex-col justify-end p-space-md shadow-sm" id="preview-box">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A clean top-down photograph of an item found on a university campus table, such as a leather keychain with brass key and an academic lanyard, soft collegiate light, crisp documentary aesthetic" id="preview-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKpseKrEFnlLPbfYG72KDU4a8MsGQki7bxXNMJl9fJt_NeTBLjCToC05vxs-uroMov1uPdZeGCNGI7h6JMWpfmgbp2N4RZ81zjkNwXiSguGj6Bu-Ul8MKwcTpfX4EfcXdXSmDCtrqf2Lu0wx8spaRaSS1BvJcXubLSu_-iS-liU85iQf98mcFc0cLOq6JAMOboVRY3q6arlnyf5y91C21kSe9qBlTlBDRcqu5nOys"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between text-on-primary">
+<span class="font-label-md text-label-md flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">check_circle</span>
+                ตัวอย่างการถ่ายติดมุมชัดเจน
+              </span>
+<span class="font-body-sm text-body-sm opacity-80">ซ่อนข้อมูลอ่อนไหวอัตโนมัติ</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. ตอนนี้ของอยู่ที่ไหน (3 Options) -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center font-bold">4</span>
+<div>
+<h2 class="font-title-md text-title-md text-primary">ตอนนี้ของอยู่ที่ไหน?</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">เลือกการจัดการทรัพย์สินปัจจุบัน เพื่อความโปร่งใสและสะดวกต่อการมารับ</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Option A: ฝากห้องกิจการ (Recommended) -->
+<label class="relative flex flex-col justify-between p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container-high cursor-pointer transition-all has-[:checked]:bg-primary-container has-[:checked]:text-on-primary group shadow-sm">
+<input checked="" class="sr-only peer" name="custody_location" type="radio" value="student_affairs"/>
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="material-symbols-outlined text-[28px] text-secondary peer-checked:text-secondary-fixed">meeting_room</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-badge text-label-badge px-2 py-0.5 rounded-full font-bold">แนะนำ</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold mb-1 group-has-[:checked]:text-on-primary">ฝากไว้ที่ฝ่ายกิจการฯ แล้ว</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant group-has-[:checked]:text-on-primary/80">
+                นำไปมอบให้ครู/เจ้าหน้าที่ห้องกิจการนักศึกษา อาคาร 1 เรียบร้อยแล้ว
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center gap-1 font-label-md text-label-md text-secondary group-has-[:checked]:text-secondary-fixed">
+<span class="material-symbols-outlined text-[16px]">security</span>
+<span>ปลอดภัยที่สุด มีรหัสตู้นิรภัย</span>
+</div>
+</label>
+<!-- Option B: ฝากครู/ป้อมยาม -->
+<label class="relative flex flex-col justify-between p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container-high cursor-pointer transition-all has-[:checked]:bg-primary-container has-[:checked]:text-on-primary group shadow-sm">
+<input class="sr-only peer" name="custody_location" type="radio" value="teacher_guard"/>
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="material-symbols-outlined text-[28px] text-on-surface-variant group-has-[:checked]:text-secondary-fixed">local_police</span>
+<span class="font-label-badge text-label-badge text-on-surface-variant group-has-[:checked]:text-on-primary/70">จุดพักใกล้เคียง</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold mb-1 group-has-[:checked]:text-on-primary">ฝากอาจารย์ / ป้อมยาม</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant group-has-[:checked]:text-on-primary/80">
+                ฝากอาจารย์ประจำห้องเรียน, ครูผู้สอน หรือพี่ยามหน้าประตูใหญ่
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center gap-1 font-label-md text-label-md text-on-surface-variant group-has-[:checked]:text-on-primary/80">
+<span class="material-symbols-outlined text-[16px]">location_away</span>
+<span>เจ้าหน้าที่จุดส่งมอบรับทราบ</span>
+</div>
+</label>
+<!-- Option C: เก็บรักษาไว้เองชั่วคราว -->
+<label class="relative flex flex-col justify-between p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container-high cursor-pointer transition-all has-[:checked]:bg-primary-container has-[:checked]:text-on-primary group shadow-sm">
+<input class="sr-only peer" name="custody_location" type="radio" value="self_custody"/>
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="material-symbols-outlined text-[28px] text-on-surface-variant group-has-[:checked]:text-secondary-fixed">handshake</span>
+<span class="font-label-badge text-label-badge text-on-surface-variant group-has-[:checked]:text-on-primary/70">ติดต่อนัดรับเอง</span>
+</div>
+<h3 class="font-title-md text-title-md font-semibold mb-1 group-has-[:checked]:text-on-primary">เก็บรักษาไว้เองชั่วคราว</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant group-has-[:checked]:text-on-primary/80">
+                ผู้เก็บยังพกติดตัวอยู่ เจ้าของสามารถทักแชท Line หรือโทรนัดเจอรอบวิทยาลัย
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center gap-1 font-label-md text-label-md text-on-surface-variant group-has-[:checked]:text-on-primary/80">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span>ระบุเบอร์/Line ติดต่อชัดเจน</span>
+</div>
+</label>
+</div>
+</section>
+<!-- 5. ข้อมูลผู้เก็บได้ -->
+<section class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm space-y-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-7 h-7 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg flex items-center justify-center font-bold">5</span>
+<div>
+<h2 class="font-title-md text-title-md text-primary">ข้อมูลผู้เก็บได้ (สำหรับการติดต่อ)</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">ข้อมูลนี้จะใช้เพื่อประสานงานส่งมอบและบันทึกคะแนนความดีจิตอาสา</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-md text-label-md text-on-surface block">ชื่อ-นามสกุล และ แผนก/สาขาวิชา</label>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md px-space-md py-space-sm rounded-lg outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="finder-name" placeholder="เช่น นายชลธี พึ่งเจริญ (ปวส.1 คอมพิวเตอร์ธุรกิจ)" required="" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-md text-label-md text-on-surface block">เบอร์โทรศัพท์ หรือ LINE ID ที่สะดวก</label>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline font-body-md text-body-md px-space-md py-space-sm rounded-lg outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="finder-contact" placeholder="เช่น 089-123-4567 / Line: chonlatee_k" required="" type="text"/>
+</div>
+</div>
+<!-- Privacy Assurance -->
+<div class="bg-surface-container-high/50 p-space-sm rounded-lg flex items-center gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container">lock</span>
+<span class="font-body-sm text-body-sm">
+            ข้อมูลการติดต่อจะแสดงเฉพาะเมื่อนักศึกษาที่ทำหายผ่านการยืนยันรหัสนักศึกษาแล้วเท่านั้น
+          </span>
+</div>
+</section>
+<!-- Action Button Area -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed shrink-0">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div>
+<p class="font-label-lg text-label-lg text-primary">น้ำใจเล็กๆ สร้างสังคมวิทยาลัยที่น่าอยู่</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">ขอขอบคุณที่ช่วยเพื่อนนักศึกษาและอาจารย์ทุกคนด้วยกันครับ</p>
+</div>
+</div>
+<button class="w-full md:w-auto px-space-xl py-space-sm bg-primary text-on-primary hover:bg-primary-container font-label-lg text-label-lg rounded-lg shadow-md transition-all flex items-center justify-center gap-space-xs active:scale-[0.98]" id="submit-btn" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>ส่งข้อมูลแจ้งพบของ</span>
+</button>
+</div>
+</form>
+<!-- Success Feedback Overlay Modal (Hidden by Default) -->
+<div class="hidden fixed inset-0 z-50 flex items-center justify-center p-margin-mobile bg-primary/60 backdrop-blur-sm transition-opacity" id="success-modal">
+<div class="bg-surface-container-lowest max-w-lg w-full rounded-xl p-space-xl shadow-xl text-center space-y-space-md animate-in fade-in zoom-in-95 duration-200">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed text-on-secondary-fixed mx-auto flex items-center justify-center">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">แจ้งพบของเรียบร้อยแล้ว!</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+            ข้อมูลสิ่งของถูกบันทึกลงกระดานกลางวิทยาลัยเรียบร้อย และระบบส่งข้อความแจ้งห้องฝ่ายกิจการนักศึกษาแล้ว
+          </p>
+</div>
+<div class="bg-surface-container rounded-lg p-space-md text-left font-body-sm text-body-sm space-y-1">
+<div class="flex justify-between">
+<span class="text-on-surface-variant">รหัสการรับแจ้ง:</span>
+<span class="font-mono font-bold text-primary">FND-2025-089</span>
+</div>
+<div class="flex justify-between">
+<span class="text-on-surface-variant">บันทึกชั่วโมงจิตอาสา:</span>
+<span class="text-secondary font-semibold">+1 ชั่วโมงความดี</span>
+</div>
+</div>
+<div class="pt-space-xs flex flex-col gap-space-xs">
+<button class="w-full py-space-sm bg-primary text-on-primary hover:bg-primary-container rounded-lg font-label-lg text-label-lg transition-colors" onclick="resetFormState()" type="button">
+            กลับสู่หน้าหลัก / แจ้งรายการอื่น
+          </button>
+</div>
+</div>
+</div>
+<!-- Live Recent Found Items Strip -->
+<div class="mt-space-xl pt-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-badge text-label-badge text-on-surface-variant uppercase tracking-wider">Live Activity</span>
+<h3 class="font-title-md text-title-md text-primary font-bold">ของที่มีผู้นำมาแจ้งพบในวันนี้ (3 รายการล่าสุด)</h3>
+</div>
+<a class="font-label-md text-label-md text-secondary hover:underline flex items-center gap-0.5" href="../_1/code.html">
+          ดูทั้งหมดบนบอร์ด <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mb-1">
+<span class="bg-surface-container-high px-2 py-0.5 rounded text-on-surface font-label-md text-label-md">กุญแจรถฮอนด้า</span>
+<span>15 นาทีที่แล้ว</span>
+</div>
+<p class="font-title-md text-title-md text-primary font-semibold line-clamp-1">กุญแจรีโมท เวฟ 110i ป้ายแดง</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[16px] text-outline">location_on</span>
+              โรงอาหารกลาง โต๊ะแถว 3
+            </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between font-label-md text-label-md text-on-surface-variant">
+<span class="text-secondary font-semibold">อยู่ที่ห้องฝ่ายกิจการ</span>
+<span class="text-on-surface-variant font-mono">FND-088</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mb-1">
+<span class="bg-surface-container-high px-2 py-0.5 rounded text-on-surface font-label-md text-label-md">อุปกรณ์การเรียน</span>
+<span>45 นาทีที่แล้ว</span>
+</div>
+<p class="font-title-md text-title-md text-primary font-semibold line-clamp-1">กล่องดินสอสนูปปี้สีฟ้า พร้อมไม้บรรทัด</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[16px] text-outline">location_on</span>
+              ตึก 3 ชั้น 4 ห้อง 342
+            </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between font-label-md text-label-md text-on-surface-variant">
+<span class="text-primary font-semibold">ฝากอาจารย์ประจำห้อง</span>
+<span class="text-on-surface-variant font-mono">FND-087</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-space-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mb-1">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded font-label-md text-label-md">บัตรนักศึกษา</span>
+<span>1 ชั่วโมงที่แล้ว</span>
+</div>
+<p class="font-title-md text-title-md text-primary font-semibold line-clamp-1">บัตรนักศึกษา ปวช.1 ช่างเชื่อม</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-[16px] text-outline">location_on</span>
+              ม้านั่งหน้าอาคารอำนวยการ
+            </p>
+</div>
+<div class="pt-space-xs flex items-center justify-between font-label-md text-label-md text-on-surface-variant">
+<span class="text-secondary font-semibold">อยู่ที่ห้องฝ่ายกิจการ</span>
+<span class="text-on-surface-variant font-mono">FND-086</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function appendTag(tagName) {
+    const input = document.getElementById('item-name');
+    if (input) {
+      if (input.value.trim().length === 0) {
+        input.value = tagName + ' ';
+      } else {
+        input.value = input.value.trim() + ' (' + tagName + ') ';
+      }
+      input.focus();
+    }
+  }
+
+  function setLocation(loc) {
+    const input = document.getElementById('item-location');
+    if (input) {
+      input.value = loc;
+      input.focus();
+    }
+  }
+
+  function previewUpload(event) {
+    const file = event.target.files[0];
+    if (file) {
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const previewImg = document.getElementById('preview-img');
+        if (previewImg) {
+          previewImg.src = e.target.result;
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+  }
+
+  function submitForm() {
+    const btn = document.getElementById('submit-btn');
+    const originalText = btn.innerHTML;
+    btn.innerHTML = `<span class="material-symbols-outlined animate-spin text-[20px]">progress_activity</span><span>กำลังบันทึกข้อมูล...</span>`;
+    btn.disabled = true;
+
+    setTimeout(() => {
+      btn.innerHTML = originalText;
+      btn.disabled = false;
+      const modal = document.getElementById('success-modal');
+      if (modal) {
+        modal.classList.remove('hidden');
+      }
+    }, 700);
+  }
+
+  function resetFormState() {
+    const modal = document.getElementById('success-modal');
+    if (modal) {
+      modal.classList.add('hidden');
+    }
+    const form = document.getElementById('found-item-form');
+    if (form) {
+      form.reset();
+    }
+  }
+</script></main><footer class="w-full bg-surface-container-low shadow-[0_-1px_6px_rgba(0,0,0,0.02)] mt-space-xl"><div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-center md:text-left"><div class="flex flex-col"><span class="font-title-md text-title-md text-primary font-headline-md">ศูนย์รับแจ้งของหายและประสานงานทรัพย์สินนักศึกษา</span><span class="font-body-sm text-body-sm text-on-surface-variant">งานกิจการนักศึกษาและฝ่ายส่งเสริมวินัย วิทยาลัยเทคโนโลยีและอาชีวศึกษา</span></div><div class="flex items-center gap-space-lg text-on-surface-variant font-body-sm text-body-sm"><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px]">location_on</span> อาคาร 1 ห้องกิจการนักศึกษา (ชั้น 1)</span><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px]">call</span> โทรภายใน 1104</span></div></div><div class="bg-surface-container text-center py-space-sm font-label-md text-label-md text-on-surface-variant">© 2025 วิทยาลัยระบบดิจิทัลเพื่อการเรียนรู้ งานดูแลสวัสดิภาพนักศึกษา สงวนลิขสิทธิ์</div></footer><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="../supabase-config.js"></script><script src="../supabase-integration.js"></script></body></html>
