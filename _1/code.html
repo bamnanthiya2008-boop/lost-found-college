@@ -680,16 +680,13 @@
   const filterSection = pageSections.find((section) => section.querySelector('h3'));
   const feedSection = pageSections.find((section) => section.querySelector('h4'));
 
-  [filterSection, feedSection, custodySection, statsSection].forEach((section) => {
+  [actionSection, custodySection, statsSection].forEach((section) => {
     if (section) section.style.setProperty('display', 'none', 'important');
   });
-  if (actionSection?.firstElementChild?.firstElementChild) {
-    actionSection.firstElementChild.firstElementChild.style.setProperty('display', 'none', 'important');
-  }
   if (filterSection) {
     filterSection.style.paddingTop = '1.5rem';
     const recentHeading = filterSection.querySelector('h3');
-    if (recentHeading) recentHeading.textContent = 'ค้นหารายการแจ้ง';
+    if (recentHeading) recentHeading.textContent = 'คลังรายการของที่แจ้งไว้ล่าสุด';
   }
 
   document.querySelectorAll('button[onclick*="login-modal"]').forEach((button) => {
