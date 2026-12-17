@@ -683,8 +683,8 @@
   [actionSection, custodySection, statsSection].forEach((section) => {
     if (section) section.style.setProperty('display', 'none', 'important');
   });
-  if (mainContent && feedSection) mainContent.prepend(feedSection);
   if (filterSection) {
+    filterSection.style.paddingTop = '1.5rem';
     const recentHeading = filterSection.querySelector('h3');
     if (recentHeading) recentHeading.textContent = 'ค้นหารายการแจ้ง';
   }
