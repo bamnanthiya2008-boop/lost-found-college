@@ -666,26 +666,28 @@
 <script>
   const essentialOnlyStyle = document.createElement('style');
   essentialOnlyStyle.textContent = `
-    body > main > div > div:first-child,
-    body > main > div > section:nth-of-type(3),
-    body > main > div > section:nth-of-type(4),
-    body > main > div > section:first-of-type > div > div:first-child {
+    body > main > div > div:first-child {
       display: none !important;
-    }
-    body > main > div > section:first-of-type {
-      display: none !important;
-    }
-    body > main > div > section:nth-of-type(2) {
-      padding-top: 1.5rem !important;
-    }
-    body > main > div > section:first-of-type {
-      padding-top: 1.5rem !important;
     }
   `;
   document.head.appendChild(essentialOnlyStyle);
 
-  const recentHeading = document.querySelector('h3');
-  if (recentHeading) recentHeading.textContent = 'ประวัติการแจ้งล่าสุด';
+  const mainContent = document.querySelector('main > div');
+  const pageSections = mainContent ? [...mainContent.children].filter((element) => element.tagName === 'SECTION') : [];
+  const actionSection = pageSections.find((section) => section.querySelector('[onclick*="report-lost-modal"]'));
+  const custodySection = pageSections.find((section) => section.textContent.includes('มาตรการดูแลทรัพย์สินวิทยาลัย'));
+  const statsSection = pageSections.find((section) => section.querySelector('.font-headline-lg'));
+  const filterSection = pageSections.find((section) => section.querySelector('h3'));
+  const feedSection = pageSections.find((section) => section.querySelector('h4'));
+
+  [actionSection, custodySection, statsSection].forEach((section) => {
+    if (section) section.style.setProperty('display', 'none', 'important');
+  });
+  if (mainContent && feedSection) mainContent.prepend(feedSection);
+  if (filterSection) {
+    const recentHeading = filterSection.querySelector('h3');
+    if (recentHeading) recentHeading.textContent = 'ค้นหารายการแจ้ง';
+  }
 
   document.querySelectorAll('button[onclick*="login-modal"]').forEach((button) => {
     if (!button.closest('#login-modal')) {
