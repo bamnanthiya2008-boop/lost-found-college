@@ -663,4 +663,11 @@
   }
 </script></main><footer class="w-full bg-surface-container-low shadow-[0_-1px_6px_rgba(0,0,0,0.02)] mt-space-xl"><div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-center md:text-left"><div class="flex flex-col"><span class="font-title-md text-title-md text-primary font-headline-md">ศูนย์รับแจ้งของหายและประสานงานทรัพย์สินนักศึกษา</span><span class="font-body-sm text-body-sm text-on-surface-variant">งานกิจการนักศึกษาและฝ่ายส่งเสริมวินัย วิทยาลัยเทคโนโลยีและอาชีวศึกษา</span></div><div class="flex items-center gap-space-lg text-on-surface-variant font-body-sm text-body-sm"><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px]">location_on</span> อาคาร 1 ห้องกิจการนักศึกษา (ชั้น 1)</span><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[18px]">call</span> โทรภายใน 1104</span></div></div><div class="bg-surface-container text-center py-space-sm font-label-md text-label-md text-on-surface-variant">© 2025 วิทยาลัยระบบดิจิทัลเพื่อการเรียนรู้ งานดูแลสวัสดิภาพนักศึกษา สงวนลิขสิทธิ์</div></footer>
 
+<script>
+  document.querySelectorAll('button[onclick*="login-modal"]').forEach((button) => {
+    if (!button.closest('#login-modal')) {
+      button.onclick = () => { window.location.href = '../lost_found_college_login/login.html'; };
+    }
+  });
+</script>
 </body></html>
